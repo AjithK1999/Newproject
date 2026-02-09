@@ -1,0 +1,2 @@
+Prerequisite file.
+You need to know python and SQL to do this project.
